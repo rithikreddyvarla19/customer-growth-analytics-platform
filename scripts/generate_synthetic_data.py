@@ -75,15 +75,20 @@ def build_subscriptions(customers: pd.DataFrame, rng: np.random.Generator) -> pd
     auto_renew = _weighted_choice(rng, ["Yes", "No"], [0.74, 0.26], len(sub_customers))
     cancelled = rng.random(len(sub_customers)) < 0.24
 
-    cancellation_windows = pd.to_timedelta(rng.integers(40, 420, size=len(sub_customers)), unit="D")
+    cancellation_windows = pd.Series(
+        pd.to_timedelta(rng.integers(40, 420, size=len(sub_customers)), unit="D"),
+        index=sub_customers.index,
+    )
     end_dates = pd.Series(pd.NaT, index=sub_customers.index, dtype="datetime64[ns]")
     end_dates.loc[cancelled] = (start_dates.loc[cancelled] + cancellation_windows.loc[cancelled]).values
 
     status = np.where(cancelled, "Cancelled", "Active")
-    cancel_reason = np.where(
-        cancelled,
-        _weighted_choice(rng, ["Price", "Low Usage", "Switch Competitor", "Service Issue"], [0.31, 0.27, 0.23, 0.19], len(sub_customers)),
-        np.nan,
+    cancel_reason = np.full(len(sub_customers), None, dtype=object)
+    cancel_reason[cancelled] = _weighted_choice(
+        rng,
+        ["Price", "Low Usage", "Switch Competitor", "Service Issue"],
+        [0.31, 0.27, 0.23, 0.19],
+        int(cancelled.sum()),
     )
 
     subscriptions = pd.DataFrame(
@@ -275,14 +280,14 @@ def build_churn_signals(customers: pd.DataFrame, subscriptions: pd.DataFrame, su
     base["last_nps_score"] = np.clip(np.round(rng.normal(38, 26, size=len(base))), -50, 100).astype(int)
 
     raw_risk = (
-        0.013 * base["days_since_last_activity"]
-        + 0.22 * base["payment_failures"]
-        + 0.07 * base["support_contacts_30d"]
-        + np.where(base["status"].eq("Cancelled"), 0.34, 0.0)
-        + np.where(base["last_nps_score"] < 0, 0.18, 0.0)
+        0.0035 * base["days_since_last_activity"]
+        + 0.12 * base["payment_failures"]
+        + 0.03 * base["support_contacts_30d"]
+        + np.where(base["status"].eq("Cancelled"), 0.18, 0.0)
+        + np.where(base["last_nps_score"] < 0, 0.12, 0.0)
     )
-    base["risk_score"] = np.clip(raw_risk + rng.normal(0, 0.06, len(base)), 0, 1)
-    base["churn_flag"] = (base["risk_score"] > 0.58).astype(int)
+    base["risk_score"] = np.clip(raw_risk + rng.normal(0, 0.08, len(base)), 0, 1)
+    base["churn_flag"] = (base["risk_score"] > 0.55).astype(int)
     base["signal_date"] = pd.Timestamp("2025-12-31")
 
     signals = base[

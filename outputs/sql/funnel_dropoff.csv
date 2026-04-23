@@ -1,0 +1,19 @@
+traffic_source,device_type,sessions,page_view_sessions,product_view_sessions,add_to_cart_sessions,checkout_sessions,purchase_sessions,cart_rate,checkout_rate,purchase_rate
+Organic,Mobile,9578,1374,1356,1386,1350,1419,1.0221,0.974,1.0511
+Paid Search,Mobile,9557,1423,1432,1298,1339,1350,0.9064,1.0316,1.0082
+Social,Mobile,9539,1379,1341,1410,1373,1360,1.0515,0.9738,0.9905
+Referral,Mobile,9438,1364,1374,1395,1272,1309,1.0153,0.9118,1.0291
+Email,Mobile,9394,1306,1360,1304,1388,1348,0.9588,1.0644,0.9712
+Paid Search,Desktop,5378,741,766,751,808,769,0.9804,1.0759,0.9517
+Social,Desktop,5354,803,744,771,778,773,1.0363,1.0091,0.9936
+Referral,Desktop,5306,768,762,755,771,811,0.9908,1.0212,1.0519
+Email,Desktop,5243,738,737,747,769,738,1.0136,1.0295,0.9597
+Organic,Desktop,5226,713,770,742,788,728,0.9636,1.062,0.9239
+Organic,Tablet,820,113,126,121,125,109,0.9603,1.0331,0.872
+Referral,Tablet,778,111,126,103,111,106,0.8175,1.0777,0.955
+Social,Tablet,760,106,113,100,100,121,0.885,1.0,1.21
+Paid Search,Tablet,733,90,118,98,133,98,0.8305,1.3571,0.7368
+Email,Tablet,717,93,114,96,107,103,0.8421,1.1146,0.9626
+Unknown,Mobile,62,9,13,5,9,10,0.3846,1.8,1.1111
+Unknown,Desktop,30,3,6,1,4,6,0.1667,4.0,1.5
+Unknown,Tablet,3,0,0,0,2,1,,,0.5

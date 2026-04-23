@@ -1,0 +1,563 @@
+country,state,device_type,acquisition_channel,orders,revenue,avg_order_value,revenue_rank_in_country
+USA,CA,Mobile,Paid Search,334,23731.17,71.05,1
+USA,NY,Mobile,Organic,330,23711.12,71.85,2
+USA,CA,Mobile,Organic,308,20836.04,67.65,3
+USA,TX,Mobile,Organic,276,20308.23,73.58,4
+USA,NY,Mobile,Paid Search,275,19572.46,71.17,5
+USA,ON,Mobile,Organic,236,18218.86,77.2,6
+USA,CA,Mobile,Social,244,17269.46,70.78,7
+USA,WA,Mobile,Organic,233,16600.0,71.24,8
+USA,CA,Desktop,Organic,217,16417.1,75.65,9
+USA,TX,Mobile,Paid Search,226,15882.3,70.28,10
+USA,CA,Desktop,Paid Search,221,15808.17,71.53,11
+USA,FL,Mobile,Paid Search,206,15764.21,76.53,12
+USA,TX,Desktop,Organic,191,15222.17,79.7,13
+USA,BC,Mobile,Paid Search,213,15159.29,71.17,14
+USA,ON,Mobile,Paid Search,191,15125.06,79.19,15
+USA,CA,Mobile,Referral,200,14938.62,74.69,16
+USA,NY,Mobile,Email,192,14380.6,74.9,17
+USA,TX,Mobile,Social,205,14284.04,69.68,18
+USA,ENG,Mobile,Paid Search,190,13950.4,73.42,19
+USA,IL,Mobile,Organic,189,13767.74,72.85,20
+USA,MA,Mobile,Organic,190,13610.89,71.64,21
+USA,FL,Mobile,Organic,196,13608.69,69.43,22
+USA,NY,Mobile,Social,177,13403.42,75.73,23
+USA,NY,Desktop,Organic,202,13278.9,65.74,24
+USA,BC,Mobile,Organic,193,13190.97,68.35,25
+USA,ENG,Mobile,Organic,186,13089.74,70.37,26
+USA,ON,Desktop,Organic,175,12987.11,74.21,27
+USA,FL,Mobile,Social,175,12964.36,74.08,28
+USA,TX,Mobile,Referral,178,12899.86,72.47,29
+USA,IL,Mobile,Paid Search,174,12557.55,72.17,30
+USA,CA,Desktop,Social,171,12485.78,73.02,31
+USA,MA,Mobile,Paid Search,166,12452.3,75.01,32
+USA,NY,Desktop,Paid Search,166,11682.67,70.38,33
+USA,CA,Mobile,Email,175,11612.58,66.36,34
+USA,WA,Desktop,Organic,158,11425.31,72.31,35
+USA,ON,Mobile,Social,139,10133.12,72.9,36
+USA,BC,Desktop,Paid Search,151,10041.97,66.5,37
+USA,ENG,Desktop,Paid Search,139,10040.5,72.23,38
+USA,TX,Desktop,Paid Search,152,9996.68,65.77,39
+USA,TX,Mobile,Email,135,9753.0,72.24,40
+USA,ON,Desktop,Paid Search,132,9745.33,73.83,41
+USA,ON,Mobile,Email,128,9612.39,75.1,42
+USA,IL,Desktop,Organic,131,9609.62,73.36,43
+USA,WA,Mobile,Paid Search,137,9572.91,69.88,44
+USA,BC,Mobile,Email,136,9550.66,70.23,45
+USA,IL,Mobile,Email,131,9520.19,72.67,46
+USA,FL,Desktop,Organic,138,9510.98,68.92,47
+USA,NY,Desktop,Email,129,9437.08,73.16,48
+USA,BC,Desktop,Organic,134,9313.28,69.5,49
+USA,TX,Desktop,Social,124,9237.3,74.49,50
+USA,ENG,Desktop,Organic,116,9055.32,78.06,51
+USA,FL,Desktop,Social,123,9038.23,73.48,52
+USA,IL,Mobile,Social,123,9006.09,73.22,53
+USA,TX,Desktop,Referral,117,8900.86,76.08,54
+USA,BC,Mobile,Social,122,8732.01,71.57,55
+USA,MA,Desktop,Organic,115,8615.18,74.91,56
+USA,NY,Mobile,Referral,129,8585.72,66.56,57
+USA,ENG,Mobile,Social,120,8583.9,71.53,58
+USA,IL,Desktop,Paid Search,112,8522.87,76.1,59
+USA,FL,Desktop,Paid Search,123,8462.23,68.8,60
+USA,WA,Mobile,Social,122,8411.52,68.95,61
+USA,MA,Mobile,Referral,107,8077.83,75.49,62
+USA,CA,Desktop,Email,122,8072.43,66.17,63
+USA,CA,Mobile,Affiliate,112,8009.95,71.52,64
+USA,BC,Mobile,Referral,106,7671.27,72.37,65
+USA,MA,Mobile,Social,106,7609.13,71.78,66
+USA,IL,Mobile,Referral,99,7428.2,75.03,67
+USA,TX,Desktop,Email,93,7352.32,79.06,68
+USA,FL,Mobile,Referral,108,7348.21,68.04,69
+USA,NY,Desktop,Social,103,7334.61,71.21,70
+USA,ENG,Mobile,Referral,100,7329.29,73.29,71
+USA,CA,Desktop,Referral,102,6943.6,68.07,72
+USA,ON,Mobile,Referral,90,6887.34,76.53,73
+USA,WA,Desktop,Paid Search,86,6849.18,79.64,74
+USA,WA,Mobile,Referral,97,6839.23,70.51,75
+USA,MA,Mobile,Email,90,6807.61,75.64,76
+USA,FL,Mobile,Email,93,6656.4,71.57,77
+USA,FL,Mobile,Affiliate,92,6554.83,71.25,78
+Canada,CA,Mobile,Organic,85,6412.79,75.44,1
+USA,ON,Desktop,Social,83,6381.11,76.88,79
+USA,WA,Mobile,Email,77,6323.07,82.12,80
+USA,NY,Desktop,Referral,86,6304.87,73.31,81
+USA,MA,Desktop,Paid Search,88,6299.62,71.59,82
+USA,BC,Mobile,Affiliate,86,6240.96,72.57,83
+USA,ON,Desktop,Email,87,6144.26,70.62,84
+USA,NY,Mobile,Affiliate,80,5731.01,71.64,85
+USA,ENG,Mobile,Email,73,5714.12,78.28,86
+USA,IL,Desktop,Social,80,5647.86,70.6,87
+USA,WA,Mobile,Affiliate,71,5616.06,79.1,88
+USA,MA,Desktop,Social,84,5580.04,66.43,89
+USA,BC,Desktop,Email,78,5555.91,71.23,90
+USA,ENG,Desktop,Social,79,5496.19,69.57,91
+USA,IL,Desktop,Referral,68,5473.15,80.49,92
+USA,WA,Desktop,Social,71,5337.57,75.18,93
+USA,BC,Desktop,Social,78,5325.46,68.28,94
+USA,TX,Mobile,Affiliate,75,5292.79,70.57,95
+USA,CA,Desktop,Affiliate,72,5099.88,70.83,96
+USA,ENG,Desktop,Referral,71,4789.42,67.46,97
+USA,ENG,Mobile,Affiliate,64,4773.27,74.58,98
+Canada,NY,Mobile,Paid Search,63,4658.94,73.95,2
+USA,ON,Desktop,Referral,62,4559.7,73.54,99
+Canada,CA,Mobile,Social,58,4505.33,77.68,3
+USA,MA,Desktop,Email,56,4477.88,79.96,100
+USA,ON,Mobile,Affiliate,67,4457.43,66.53,101
+USA,FL,Desktop,Email,55,4437.23,80.68,102
+USA,IL,Desktop,Email,71,4415.93,62.2,103
+Canada,CA,Mobile,Paid Search,61,4349.3,71.3,4
+USA,TX,Desktop,Affiliate,54,4293.93,79.52,104
+USA,WA,Desktop,Referral,64,4288.4,67.01,105
+USA,MA,Desktop,Referral,57,4206.51,73.8,106
+USA,FL,Desktop,Affiliate,55,4112.84,74.78,107
+Canada,NY,Mobile,Social,57,4045.97,70.98,5
+Canada,CA,Desktop,Social,54,4038.5,74.79,6
+USA,FL,Desktop,Referral,58,4033.39,69.54,108
+Canada,TX,Mobile,Paid Search,54,4027.92,74.59,7
+USA,ENG,Desktop,Email,53,3971.29,74.93,109
+USA,WA,Desktop,Email,51,3843.83,75.37,110
+Canada,ON,Mobile,Organic,53,3724.01,70.26,8
+Canada,MA,Mobile,Paid Search,48,3699.0,77.06,9
+Canada,TX,Mobile,Organic,48,3666.92,76.39,10
+Canada,CA,Desktop,Organic,52,3629.49,69.8,11
+Canada,IL,Mobile,Organic,52,3614.25,69.5,12
+Canada,ON,Mobile,Paid Search,41,3425.57,83.55,13
+Canada,FL,Mobile,Paid Search,42,3397.64,80.9,14
+Canada,MA,Mobile,Organic,51,3263.29,63.99,15
+USA,BC,Desktop,Affiliate,46,3252.2,70.7,111
+Canada,NY,Desktop,Social,42,3189.83,75.95,16
+Canada,TX,Mobile,Email,47,3175.93,67.57,17
+Canada,BC,Mobile,Social,38,3175.46,83.56,18
+Canada,CA,Mobile,Referral,44,3172.14,72.09,19
+UK,NY,Mobile,Organic,39,3127.68,80.2,1
+Canada,FL,Mobile,Organic,43,3120.13,72.56,20
+USA,CA,Tablet,Organic,41,3101.04,75.64,112
+Canada,NY,Mobile,Organic,41,3073.19,74.96,21
+Canada,BC,Mobile,Organic,37,3053.16,82.52,22
+Canada,NY,Desktop,Paid Search,43,3020.27,70.24,23
+UK,CA,Mobile,Organic,36,3006.38,83.51,2
+USA,NY,Desktop,Affiliate,37,2979.66,80.53,113
+USA,WA,Desktop,Affiliate,41,2973.09,72.51,114
+USA,ENG,Desktop,Affiliate,38,2957.45,77.83,115
+Canada,CA,Desktop,Paid Search,40,2924.35,73.11,24
+USA,MA,Mobile,Affiliate,41,2910.93,71.0,116
+USA,IL,Mobile,Affiliate,47,2902.58,61.76,117
+UK,TX,Mobile,Paid Search,43,2848.98,66.26,3
+Canada,IL,Desktop,Paid Search,36,2813.34,78.15,25
+Canada,IL,Mobile,Paid Search,38,2762.21,72.69,26
+UK,CA,Mobile,Paid Search,34,2757.5,81.1,4
+USA,NY,Tablet,Paid Search,33,2727.07,82.64,118
+USA,BC,Desktop,Referral,39,2725.81,69.89,119
+Canada,NY,Desktop,Organic,35,2582.08,73.77,27
+Canada,TX,Desktop,Organic,36,2560.57,71.13,28
+Canada,TX,Desktop,Paid Search,35,2533.18,72.38,29
+Canada,WA,Mobile,Organic,37,2493.72,67.4,30
+USA,ON,Desktop,Affiliate,38,2462.54,64.8,120
+Canada,BC,Mobile,Paid Search,36,2443.8,67.88,31
+UK,NY,Mobile,Paid Search,37,2440.6,65.96,5
+Canada,IL,Desktop,Organic,31,2391.94,77.16,32
+Canada,BC,Mobile,Email,34,2346.11,69.0,33
+Canada,CA,Desktop,Referral,31,2344.76,75.64,34
+USA,TX,Tablet,Organic,30,2335.49,77.85,121
+USA,CA,Tablet,Paid Search,32,2310.19,72.19,122
+Canada,ON,Mobile,Social,30,2277.42,75.91,35
+UK,BC,Mobile,Organic,31,2229.71,71.93,6
+USA,IL,Tablet,Organic,31,2213.14,71.39,123
+UK,ON,Mobile,Paid Search,27,2206.74,81.73,7
+Canada,FL,Desktop,Paid Search,26,2199.08,84.58,36
+Canada,TX,Mobile,Social,30,2144.84,71.49,37
+USA,ON,Tablet,Organic,28,2135.73,76.28,124
+USA,FL,Tablet,Paid Search,29,2133.96,73.58,125
+USA,IL,Desktop,Affiliate,28,2118.56,75.66,126
+Canada,MA,Desktop,Paid Search,31,2115.86,68.25,38
+Canada,MA,Mobile,Social,30,2101.94,70.06,39
+Canada,WA,Desktop,Paid Search,25,2099.17,83.97,40
+UK,ON,Mobile,Organic,28,2058.08,73.5,8
+USA,NY,Tablet,Organic,30,2056.59,68.55,127
+Canada,FL,Desktop,Organic,26,2026.96,77.96,41
+Canada,WA,Mobile,Paid Search,30,2011.08,67.04,42
+Canada,FL,Mobile,Email,28,1994.23,71.22,43
+Canada,ENG,Mobile,Paid Search,31,1991.06,64.23,44
+USA,WA,Tablet,Organic,27,1966.61,72.84,128
+UK,ON,Mobile,Social,27,1953.7,72.36,9
+Canada,ENG,Desktop,Paid Search,26,1935.57,74.45,45
+Canada,TX,Mobile,Referral,25,1885.86,75.43,46
+USA,FL,Tablet,Organic,25,1881.76,75.27,129
+Canada,ENG,Desktop,Organic,26,1854.39,71.32,47
+UK,TX,Mobile,Organic,24,1845.28,76.89,10
+USA,TX,Tablet,Referral,27,1839.23,68.12,130
+Canada,ENG,Mobile,Email,23,1838.93,79.95,48
+Canada,WA,Mobile,Social,25,1831.26,73.25,49
+USA,MA,Desktop,Affiliate,23,1825.36,79.36,131
+Canada,ON,Desktop,Organic,25,1797.5,71.9,50
+Canada,ON,Mobile,Email,25,1777.43,71.1,51
+Canada,BC,Desktop,Organic,24,1771.51,73.81,52
+Canada,IL,Mobile,Referral,20,1758.38,87.92,53
+USA,IL,Tablet,Social,22,1750.63,79.57,132
+UK,BC,Mobile,Paid Search,23,1743.15,75.79,11
+UK,NY,Mobile,Email,24,1733.88,72.25,12
+Canada,ENG,Mobile,Social,23,1718.34,74.71,54
+Canada,WA,Mobile,Email,23,1712.18,74.44,55
+Canada,BC,Desktop,Paid Search,23,1705.8,74.17,56
+Canada,ENG,Desktop,Email,22,1696.92,77.13,57
+UK,TX,Desktop,Paid Search,25,1682.24,67.29,13
+USA,BC,Tablet,Paid Search,21,1673.35,79.68,133
+Canada,ENG,Mobile,Organic,26,1666.77,64.11,58
+USA,FL,Tablet,Social,23,1664.91,72.39,134
+Canada,WA,Desktop,Organic,27,1656.1,61.34,59
+USA,ON,Tablet,Paid Search,23,1647.04,71.61,135
+Canada,CA,Mobile,Email,20,1642.04,82.1,60
+Canada,NY,Mobile,Referral,26,1601.75,61.61,61
+Canada,TX,Desktop,Email,25,1599.56,63.98,62
+Canada,ON,Desktop,Social,23,1592.08,69.22,63
+UK,CA,Desktop,Organic,20,1587.67,79.38,14
+Canada,IL,Mobile,Social,22,1569.26,71.33,64
+Canada,FL,Mobile,Referral,22,1541.45,70.07,65
+Canada,CA,Desktop,Affiliate,20,1535.65,76.78,66
+USA,IL,Tablet,Paid Search,18,1520.99,84.5,136
+UK,FL,Mobile,Organic,18,1467.49,81.53,15
+Canada,IL,Desktop,Social,18,1451.3,80.63,67
+UK,ENG,Mobile,Paid Search,19,1445.31,76.07,16
+Canada,CA,Mobile,Affiliate,19,1442.81,75.94,68
+USA,BC,Tablet,Organic,21,1427.55,67.98,137
+USA,CA,Tablet,Referral,20,1397.62,69.88,138
+Canada,CA,Desktop,Email,19,1392.59,73.29,69
+Canada,MA,Desktop,Organic,21,1387.45,66.07,70
+USA,WA,Tablet,Paid Search,21,1382.77,65.85,139
+Canada,TX,Mobile,Affiliate,17,1381.4,81.26,71
+Canada,FL,Mobile,Affiliate,17,1377.5,81.03,72
+Canada,TX,Desktop,Social,19,1376.35,72.44,73
+UK,CA,Desktop,Paid Search,20,1367.0,68.35,17
+USA,TX,Tablet,Social,21,1360.38,64.78,140
+USA,TX,Tablet,Paid Search,19,1356.89,71.42,141
+Canada,BC,Mobile,Referral,22,1344.37,61.11,74
+UK,IL,Mobile,Organic,19,1300.56,68.45,18
+UK,NY,Mobile,Social,16,1297.27,81.08,19
+Canada,MA,Desktop,Social,19,1295.29,68.17,75
+USA,NY,Tablet,Social,20,1286.89,64.34,142
+Canada,ON,Desktop,Paid Search,20,1280.19,64.01,76
+USA,CA,Tablet,Social,17,1274.98,75.0,143
+UK,BC,Desktop,Organic,21,1273.81,60.66,20
+Canada,FL,Desktop,Affiliate,16,1257.96,78.62,77
+UK,IL,Mobile,Paid Search,17,1255.66,73.86,21
+UK,ON,Desktop,Paid Search,19,1248.43,65.71,22
+UK,NY,Mobile,Referral,21,1239.97,59.05,23
+Canada,FL,Desktop,Social,18,1239.06,68.84,78
+USA,MA,Tablet,Social,16,1234.3,77.14,144
+USA,FL,Mobile,Unknown,18,1217.62,67.65,145
+USA,ENG,Tablet,Paid Search,17,1208.04,71.06,146
+Canada,BC,Desktop,Email,19,1207.15,63.53,79
+USA,NY,Mobile,Unknown,13,1202.86,92.53,147
+UK,FL,Mobile,Social,17,1202.5,70.74,24
+Canada,FL,Desktop,Email,14,1197.31,85.52,80
+USA,NY,Tablet,Referral,15,1193.22,79.55,148
+USA,ON,Tablet,Referral,13,1192.35,91.72,149
+UK,CA,Mobile,Social,16,1176.55,73.53,25
+Canada,BC,Desktop,Affiliate,16,1175.27,73.45,81
+UK,FL,Desktop,Organic,19,1170.31,61.6,26
+USA,ON,Mobile,Unknown,12,1157.34,96.44,150
+Canada,ON,Mobile,Referral,18,1156.6,64.26,82
+Canada,MA,Mobile,Referral,15,1155.96,77.06,83
+UK,MA,Mobile,Organic,14,1154.07,82.43,27
+UK,NY,Desktop,Paid Search,19,1152.75,60.67,28
+UK,MA,Mobile,Social,13,1152.63,88.66,29
+UK,MA,Desktop,Organic,15,1152.07,76.8,30
+UK,NY,Desktop,Organic,17,1139.06,67.0,31
+USA,ENG,Tablet,Organic,18,1138.88,63.27,151
+Canada,WA,Desktop,Email,16,1108.27,69.27,84
+USA,MA,Tablet,Organic,15,1086.76,72.45,152
+UK,IL,Desktop,Paid Search,14,1079.21,77.09,32
+UK,CA,Mobile,Affiliate,14,1064.6,76.04,33
+USA,BC,Tablet,Email,13,1032.97,79.46,153
+USA,FL,Desktop,Unknown,13,1024.84,78.83,154
+USA,BC,Tablet,Referral,11,1020.69,92.79,155
+USA,CA,Mobile,Unknown,15,1011.69,67.45,156
+USA,MA,Tablet,Referral,15,1005.09,67.01,157
+USA,BC,Tablet,Affiliate,13,1002.96,77.15,158
+UK,ON,Desktop,Organic,16,999.65,62.48,34
+Canada,WA,Mobile,Affiliate,16,997.81,62.36,85
+USA,CA,Tablet,Email,14,991.34,70.81,159
+Canada,IL,Mobile,Email,15,982.45,65.5,86
+USA,NY,Desktop,Unknown,14,974.9,69.64,160
+UK,TX,Desktop,Email,11,965.55,87.78,35
+Canada,ON,Desktop,Referral,13,965.38,74.26,87
+USA,TX,Mobile,Unknown,15,965.37,64.36,161
+UK,TX,Desktop,Social,13,964.41,74.19,36
+USA,NY,Tablet,Email,13,963.58,74.12,162
+USA,MA,Mobile,Unknown,12,956.98,79.75,163
+Canada,FL,Desktop,Referral,14,952.73,68.05,88
+UK,FL,Mobile,Paid Search,13,950.01,73.08,37
+Canada,NY,Mobile,Email,13,948.27,72.94,89
+UK,IL,Mobile,Affiliate,12,941.24,78.44,38
+UK,ON,Mobile,Email,13,936.15,72.01,39
+USA,IL,Tablet,Email,12,934.94,77.91,164
+USA,MA,Tablet,Paid Search,14,931.83,66.56,165
+UK,FL,Desktop,Social,12,916.74,76.39,40
+UK,WA,Mobile,Organic,11,905.32,82.3,41
+USA,FL,Tablet,Referral,11,903.84,82.17,166
+Canada,FL,Mobile,Social,10,901.22,90.12,90
+USA,FL,Tablet,Email,11,896.6,81.51,167
+USA,ENG,Mobile,Unknown,11,890.82,80.98,168
+Canada,ENG,Desktop,Social,13,890.24,68.48,91
+USA,WA,Tablet,Social,10,888.16,88.82,169
+UK,WA,Mobile,Social,13,887.46,68.27,42
+Canada,NY,Mobile,Affiliate,12,886.52,73.88,92
+UK,ON,Desktop,Email,10,867.85,86.78,43
+UK,NY,Desktop,Social,11,844.21,76.75,44
+Canada,IL,Mobile,Affiliate,13,842.99,64.85,93
+UK,CA,Desktop,Social,10,838.45,83.84,45
+UK,NY,Desktop,Referral,10,837.38,83.74,46
+UK,ENG,Mobile,Organic,14,833.54,59.54,47
+USA,CA,Tablet,Affiliate,11,828.22,75.29,170
+Canada,ENG,Mobile,Affiliate,9,826.9,91.88,94
+USA,TX,Desktop,Unknown,12,822.29,68.52,171
+Canada,ON,Desktop,Email,12,821.09,68.42,95
+USA,WA,Tablet,Email,13,818.91,62.99,172
+Canada,ON,Desktop,Affiliate,12,818.2,68.18,96
+Canada,TX,Desktop,Affiliate,11,812.45,73.86,97
+Canada,WA,Mobile,Unknown,12,811.08,67.59,98
+USA,IL,Tablet,Affiliate,8,805.98,100.75,173
+UK,TX,Mobile,Email,12,803.48,66.96,48
+Canada,NY,Desktop,Referral,12,797.63,66.47,99
+USA,FL,Tablet,Affiliate,11,788.12,71.65,174
+Canada,NY,Desktop,Email,12,781.24,65.1,100
+UK,TX,Desktop,Organic,11,778.66,70.79,49
+Canada,BC,Desktop,Social,12,777.87,64.82,101
+Canada,CA,Tablet,Organic,10,777.75,77.78,102
+USA,ON,Tablet,Social,10,772.11,77.21,175
+USA,CA,Desktop,Unknown,11,761.71,69.25,176
+UK,IL,Mobile,Email,10,756.44,75.64,50
+USA,ENG,Tablet,Referral,14,752.04,53.72,177
+UK,TX,Mobile,Referral,12,747.79,62.32,51
+USA,ON,Tablet,Email,11,746.82,67.89,178
+Canada,ON,Mobile,Affiliate,12,742.38,61.87,103
+UK,IL,Mobile,Referral,10,741.92,74.19,52
+UK,MA,Desktop,Social,10,741.89,74.19,53
+Canada,WA,Desktop,Affiliate,13,741.08,57.01,104
+UK,CA,Mobile,Email,12,736.89,61.41,54
+Canada,FL,Mobile,Unknown,8,734.43,91.8,105
+USA,WA,Desktop,Unknown,8,729.32,91.16,179
+USA,IL,Tablet,Referral,9,720.91,80.1,180
+USA,ENG,Tablet,Social,10,714.2,71.42,181
+UK,BC,Desktop,Paid Search,10,713.3,71.33,55
+USA,WA,Mobile,Unknown,12,711.9,59.32,182
+UK,MA,Desktop,Paid Search,9,709.44,78.83,56
+UK,MA,Mobile,Paid Search,10,706.46,70.65,57
+Canada,BC,Desktop,Referral,12,691.61,57.63,106
+UK,ENG,Desktop,Paid Search,11,690.91,62.81,58
+UK,FL,Mobile,Email,9,684.29,76.03,59
+UK,TX,Mobile,Affiliate,10,681.58,68.16,60
+Canada,ENG,Mobile,Referral,9,675.01,75.0,107
+UK,WA,Desktop,Affiliate,10,670.91,67.09,61
+UK,FL,Desktop,Paid Search,8,668.31,83.54,62
+UK,ENG,Mobile,Social,12,667.47,55.62,63
+UK,IL,Desktop,Organic,8,658.82,82.35,64
+Canada,MA,Desktop,Referral,12,646.59,53.88,108
+UK,MA,Mobile,Email,8,644.1,80.51,65
+UK,TX,Mobile,Social,10,641.37,64.14,66
+Canada,NY,Tablet,Paid Search,8,636.14,79.52,109
+UK,WA,Mobile,Affiliate,13,635.15,48.86,67
+UK,ON,Mobile,Affiliate,8,629.84,78.73,68
+UK,TX,Desktop,Referral,7,620.15,88.59,69
+UK,WA,Desktop,Paid Search,8,607.09,75.89,70
+UK,BC,Desktop,Email,8,606.24,75.78,71
+UK,ON,Desktop,Referral,10,605.37,60.54,72
+UK,ON,Desktop,Social,8,604.77,75.6,73
+USA,TX,Tablet,Email,5,597.55,119.51,183
+UK,WA,Mobile,Paid Search,7,593.96,84.85,74
+Canada,ENG,Desktop,Affiliate,7,592.29,84.61,110
+Canada,NY,Desktop,Affiliate,8,577.38,72.17,111
+Canada,CA,Tablet,Social,7,576.83,82.4,112
+UK,IL,Desktop,Affiliate,6,564.06,94.01,75
+UK,BC,Mobile,Email,9,561.5,62.39,76
+USA,ENG,Tablet,Affiliate,9,553.75,61.53,184
+Canada,TX,Tablet,Paid Search,8,548.72,68.59,113
+UK,WA,Desktop,Email,6,543.59,90.6,77
+Canada,NY,Tablet,Social,7,540.1,77.16,114
+USA,ENG,Tablet,Email,7,539.37,77.05,185
+Canada,WA,Mobile,Referral,8,536.06,67.01,115
+UK,CA,Desktop,Referral,8,534.77,66.85,78
+Canada,FL,Tablet,Paid Search,7,532.97,76.14,116
+Canada,ON,Tablet,Organic,7,523.36,74.77,117
+UK,TX,Desktop,Affiliate,7,523.13,74.73,79
+UK,IL,Mobile,Social,8,519.96,65.0,80
+UK,ENG,Desktop,Organic,8,513.37,64.17,81
+Canada,IL,Desktop,Referral,8,510.16,63.77,118
+Canada,ENG,Desktop,Referral,6,504.42,84.07,119
+Canada,TX,Desktop,Referral,8,502.51,62.81,120
+Canada,MA,Tablet,Paid Search,8,493.54,61.69,121
+UK,CA,Desktop,Affiliate,7,492.75,70.39,82
+UK,BC,Mobile,Referral,8,488.91,61.11,83
+Canada,NY,Tablet,Organic,7,488.09,69.73,122
+USA,MA,Tablet,Email,7,486.99,69.57,186
+UK,TX,Tablet,Paid Search,5,479.41,95.88,84
+UK,BC,Mobile,Affiliate,6,476.9,79.48,85
+UK,BC,Mobile,Social,7,474.1,67.73,86
+UK,CA,Mobile,Referral,4,471.05,117.76,87
+Canada,BC,Desktop,Unknown,4,470.12,117.53,123
+UK,ON,Mobile,Referral,9,469.58,52.18,88
+Canada,WA,Tablet,Paid Search,6,468.01,78.0,124
+UK,CA,Desktop,Email,8,467.82,58.48,89
+Canada,MA,Desktop,Email,5,462.93,92.59,125
+USA,ON,Tablet,Affiliate,6,460.75,76.79,187
+USA,ENG,Desktop,Unknown,8,458.35,57.29,188
+Canada,FL,Tablet,Email,5,456.6,91.32,126
+UK,ON,Tablet,Organic,6,452.83,75.47,90
+USA,IL,Desktop,Unknown,6,452.53,75.42,189
+Canada,ON,Tablet,Paid Search,6,442.9,73.82,127
+Canada,ON,Tablet,Referral,6,441.76,73.63,128
+USA,BC,Tablet,Social,7,432.79,61.83,190
+UK,ENG,Desktop,Referral,5,425.63,85.13,91
+USA,MA,Desktop,Unknown,6,422.46,70.41,191
+UK,WA,Mobile,Email,5,420.5,84.1,92
+UK,FL,Mobile,Referral,7,417.19,59.6,93
+UK,WA,Desktop,Organic,5,417.15,83.43,94
+UK,CA,Tablet,Paid Search,4,416.15,104.04,95
+Canada,WA,Desktop,Social,6,412.57,68.76,129
+Canada,ENG,Mobile,Unknown,7,412.55,58.94,130
+UK,IL,Desktop,Email,7,412.2,58.89,96
+USA,WA,Tablet,Affiliate,5,405.28,81.06,192
+UK,MA,Desktop,Email,6,399.94,66.66,97
+Canada,IL,Desktop,Email,5,396.03,79.21,131
+UK,MA,Mobile,Referral,7,395.24,56.46,98
+USA,WA,Tablet,Referral,7,392.87,56.12,193
+UK,ENG,Mobile,Referral,5,391.66,78.33,99
+UK,BC,Desktop,Affiliate,5,388.48,77.7,100
+Canada,ENG,Tablet,Organic,6,376.9,62.82,132
+UK,FL,Mobile,Affiliate,5,372.82,74.56,101
+USA,NY,Tablet,Affiliate,6,365.25,60.88,194
+UK,BC,Desktop,Social,5,363.45,72.69,102
+UK,IL,Desktop,Unknown,3,356.46,118.82,103
+Canada,CA,Tablet,Paid Search,7,356.13,50.88,133
+UK,ENG,Desktop,Social,7,355.76,50.82,104
+USA,MA,Tablet,Affiliate,4,353.41,88.35,195
+Canada,MA,Mobile,Affiliate,8,348.11,43.51,134
+UK,BC,Desktop,Referral,5,345.58,69.12,105
+USA,TX,Tablet,Affiliate,5,342.65,68.53,196
+UK,WA,Desktop,Social,7,341.56,48.79,106
+Canada,BC,Tablet,Social,5,341.39,68.28,135
+UK,MA,Desktop,Referral,3,340.47,113.49,107
+Canada,WA,Desktop,Unknown,5,339.74,67.95,136
+Canada,NY,Mobile,Unknown,4,331.02,82.75,137
+Canada,MA,Tablet,Organic,4,325.8,81.45,138
+Canada,IL,Tablet,Paid Search,4,318.94,79.73,139
+UK,NY,Desktop,Email,5,317.47,63.49,108
+Canada,BC,Mobile,Affiliate,3,314.33,104.78,140
+USA,ON,Desktop,Unknown,5,312.44,62.49,197
+Canada,ON,Mobile,Unknown,4,311.19,77.8,141
+Canada,CA,Desktop,Unknown,4,305.28,76.32,142
+Canada,BC,Tablet,Organic,5,299.03,59.81,143
+UK,IL,Desktop,Referral,4,297.9,74.47,109
+UK,IL,Desktop,Social,5,293.7,58.74,110
+Canada,BC,Mobile,Unknown,3,292.62,97.54,144
+UK,MA,Mobile,Affiliate,5,290.39,58.08,111
+UK,BC,Tablet,Email,2,290.36,145.18,112
+UK,IL,Tablet,Email,3,280.05,93.35,113
+Canada,WA,Tablet,Organic,3,278.11,92.7,145
+Canada,ENG,Tablet,Email,3,275.68,91.89,146
+UK,FL,Desktop,Referral,6,272.53,45.42,114
+Canada,TX,Tablet,Social,5,261.05,52.21,147
+Canada,IL,Tablet,Organic,4,255.08,63.77,148
+UK,ENG,Mobile,Email,3,255.06,85.02,115
+UK,IL,Mobile,Unknown,2,248.63,124.31,116
+UK,MA,Tablet,Organic,4,234.86,58.72,117
+UK,TX,Tablet,Affiliate,2,234.35,117.17,118
+Canada,CA,Tablet,Referral,3,230.78,76.93,149
+UK,BC,Tablet,Organic,3,227.19,75.73,119
+UK,FL,Desktop,Email,2,223.81,111.91,120
+UK,WA,Tablet,Paid Search,3,222.01,74.0,121
+UK,CA,Tablet,Organic,3,220.41,73.47,122
+UK,ENG,Tablet,Organic,3,220.14,73.38,123
+UK,NY,Tablet,Paid Search,4,219.08,54.77,124
+Canada,ON,Desktop,Unknown,2,210.0,105.0,150
+Canada,BC,Tablet,Paid Search,4,205.41,51.35,151
+Canada,NY,Tablet,Email,3,204.96,68.32,152
+USA,TX,Tablet,Unknown,3,203.93,67.98,198
+UK,ON,Tablet,Social,3,203.75,67.92,125
+Canada,ON,Tablet,Social,2,203.57,101.78,153
+UK,TX,Tablet,Social,3,198.66,66.22,126
+Canada,MA,Mobile,Email,5,196.47,39.29,154
+UK,FL,Mobile,Unknown,3,189.42,63.14,127
+UK,FL,Tablet,Paid Search,2,186.62,93.31,128
+Canada,MA,Desktop,Affiliate,3,186.54,62.18,155
+Canada,CA,Mobile,Unknown,2,183.52,91.76,156
+Canada,IL,Desktop,Affiliate,3,180.65,60.22,157
+Canada,WA,Tablet,Social,2,177.79,88.89,158
+Canada,FL,Tablet,Organic,3,173.9,57.97,159
+Canada,IL,Tablet,Social,3,166.59,55.53,160
+Canada,ENG,Desktop,Unknown,2,166.27,83.14,161
+UK,NY,Mobile,Affiliate,2,165.1,82.55,129
+UK,MA,Tablet,Social,2,160.44,80.22,130
+UK,TX,Mobile,Unknown,2,159.69,79.84,131
+Canada,FL,Tablet,Social,1,157.86,157.86,162
+UK,FL,Tablet,Referral,2,155.96,77.98,132
+Canada,IL,Tablet,Referral,2,155.86,77.93,163
+UK,NY,Tablet,Referral,2,150.33,75.16,133
+UK,FL,Desktop,Unknown,2,147.55,73.78,134
+UK,ON,Desktop,Affiliate,2,147.27,73.63,135
+Canada,MA,Mobile,Unknown,2,145.77,72.88,164
+UK,CA,Tablet,Referral,2,145.47,72.73,136
+UK,BC,Tablet,Social,2,144.68,72.34,137
+Canada,FL,Tablet,Referral,3,143.6,47.87,165
+Canada,WA,Desktop,Referral,2,142.6,71.3,166
+Canada,BC,Tablet,Email,3,141.5,47.17,167
+UK,TX,Tablet,Email,1,140.14,140.14,138
+Canada,MA,Tablet,Social,2,140.03,70.02,168
+UK,TX,Tablet,Organic,2,139.02,69.51,139
+UK,BC,Tablet,Paid Search,2,136.77,68.39,140
+Canada,BC,Tablet,Affiliate,2,136.27,68.13,169
+USA,BC,Mobile,Unknown,3,134.51,44.84,199
+Canada,BC,Tablet,Referral,2,133.7,66.85,170
+UK,IL,Tablet,Organic,2,130.59,65.3,141
+Canada,FL,Desktop,Unknown,3,128.24,42.75,171
+Canada,WA,Tablet,Affiliate,1,125.96,125.96,172
+Canada,CA,Tablet,Email,2,123.44,61.72,173
+USA,MA,Tablet,Unknown,1,122.84,122.84,200
+USA,NY,Tablet,Unknown,2,122.54,61.27,201
+UK,IL,Tablet,Social,1,116.43,116.43,142
+UK,ENG,Tablet,Referral,1,115.16,115.16,143
+UK,NY,Desktop,Affiliate,1,112.28,112.28,144
+Canada,TX,Tablet,Organic,3,111.05,37.02,174
+Canada,ENG,Tablet,Social,3,110.63,36.88,175
+UK,ENG,Tablet,Paid Search,2,110.54,55.27,145
+Canada,WA,Tablet,Email,2,109.8,54.9,176
+Canada,IL,Tablet,Affiliate,1,109.25,109.25,177
+Canada,TX,Tablet,Email,2,109.13,54.56,178
+Canada,IL,Mobile,Unknown,2,106.51,53.26,179
+Canada,MA,Tablet,Referral,2,100.8,50.4,180
+USA,IL,Mobile,Unknown,2,100.55,50.27,202
+Canada,TX,Desktop,Unknown,1,94.37,94.37,181
+Canada,MA,Tablet,Unknown,1,89.56,89.56,182
+UK,FL,Desktop,Affiliate,1,88.9,88.9,146
+UK,FL,Tablet,Email,1,88.53,88.53,147
+USA,WA,Tablet,Unknown,1,78.61,78.61,203
+Canada,FL,Tablet,Affiliate,2,77.96,38.98,183
+Canada,ENG,Tablet,Affiliate,1,77.39,77.39,184
+UK,FL,Tablet,Organic,1,76.12,76.12,148
+UK,NY,Tablet,Organic,2,74.92,37.46,149
+Canada,CA,Tablet,Affiliate,1,74.05,74.05,185
+UK,WA,Tablet,Email,1,71.68,71.68,150
+USA,ENG,Tablet,Unknown,1,68.95,68.95,204
+Canada,MA,Tablet,Email,1,68.86,68.86,186
+USA,CA,Tablet,Unknown,1,68.23,68.23,205
+UK,NY,Tablet,Email,1,67.97,67.97,151
+UK,NY,Tablet,Social,1,67.67,67.67,152
+UK,BC,Tablet,Affiliate,1,66.83,66.83,153
+UK,IL,Tablet,Paid Search,1,63.81,63.81,154
+Canada,ENG,Tablet,Paid Search,1,63.57,63.57,187
+UK,ON,Mobile,Unknown,1,62.21,62.21,155
+Canada,IL,Tablet,Email,1,59.59,59.59,188
+UK,ON,Tablet,Email,2,59.24,29.62,156
+UK,ON,Tablet,Paid Search,1,57.21,57.21,157
+UK,MA,Tablet,Referral,2,56.99,28.5,158
+Canada,ON,Tablet,Affiliate,1,56.25,56.25,189
+UK,WA,Mobile,Referral,1,55.14,55.14,159
+UK,IL,Tablet,Referral,2,50.89,25.45,160
+USA,BC,Desktop,Unknown,1,48.01,48.01,206
+UK,BC,Tablet,Referral,1,43.73,43.73,161
+UK,MA,Desktop,Affiliate,1,43.46,43.46,162
+Canada,NY,Tablet,Affiliate,1,32.03,32.03,190
+UK,TX,Tablet,Referral,1,30.42,30.42,163
+UK,TX,Desktop,Unknown,1,29.74,29.74,164
+UK,IL,Tablet,Affiliate,1,23.37,23.37,165
+Canada,MA,Desktop,Unknown,1,19.81,19.81,191

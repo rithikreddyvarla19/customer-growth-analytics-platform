@@ -108,7 +108,7 @@ def export_churn_analysis(conn: sqlite3.Connection, outputs_dir: Path, figures_d
 
     plt.figure(figsize=(8, 5))
     band_summary = churn_df.groupby("risk_band", observed=False)["customer_id"].count().reset_index(name="customers")
-    sns.barplot(data=band_summary, x="risk_band", y="customers", palette="flare")
+    sns.barplot(data=band_summary, x="risk_band", y="customers", hue="risk_band", palette="flare", legend=False)
     plt.title("Customer Risk Band Distribution")
     plt.tight_layout()
     plt.savefig(figures_dir / "churn_risk_distribution.png", dpi=150)

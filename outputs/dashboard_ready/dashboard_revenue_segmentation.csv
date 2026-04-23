@@ -1,0 +1,221 @@
+segment,acquisition_channel,country,device_preference,customers,avg_revenue,avg_orders,avg_risk
+Growth Potential,Organic,USA,Mobile,255,128.0,2.11,0.318
+Growth Potential,Paid Search,USA,Mobile,239,132.4,2.12,0.32
+Low Value / High Risk,Organic,USA,Mobile,232,215.26,3.07,0.476
+Low Value / High Risk,Paid Search,USA,Mobile,187,224.61,3.23,0.473
+Growth Potential,Social,USA,Mobile,158,128.68,2.06,0.321
+Growth Potential,Organic,USA,Desktop,152,129.75,2.21,0.32
+Low Value / High Risk,Organic,USA,Desktop,147,234.45,3.3,0.442
+Growth Potential,Paid Search,USA,Desktop,142,132.75,2.06,0.325
+Low Value / High Risk,Social,USA,Mobile,134,202.95,2.99,0.486
+Low Value / High Risk,Paid Search,USA,Desktop,131,225.16,3.15,0.475
+High Value Loyal,Organic,USA,Mobile,122,466.13,5.75,0.325
+High Value Loyal,Paid Search,USA,Mobile,119,474.89,5.87,0.32
+Low Value / High Risk,Email,USA,Mobile,118,220.91,3.18,0.467
+Growth Potential,Referral,USA,Mobile,110,133.6,2.2,0.322
+At Risk High Value,Organic,USA,Mobile,103,362.67,4.84,0.685
+Growth Potential,Email,USA,Mobile,103,126.31,2.0,0.318
+Low Value / High Risk,Referral,USA,Mobile,97,216.51,3.23,0.45
+Growth Potential,Social,USA,Desktop,91,134.29,2.2,0.301
+Growth Potential,Referral,USA,Desktop,87,139.48,2.17,0.314
+High Value Loyal,Social,USA,Mobile,87,470.22,5.85,0.326
+Low Value / High Risk,Social,USA,Desktop,84,221.01,3.26,0.494
+Growth Potential,Email,USA,Desktop,80,148.88,2.48,0.338
+High Value Loyal,Paid Search,USA,Desktop,74,453.33,5.93,0.293
+High Value Loyal,Organic,USA,Desktop,72,458.95,5.51,0.328
+High Value Loyal,Referral,USA,Mobile,68,433.38,5.37,0.317
+Growth Potential,Affiliate,USA,Mobile,66,137.28,2.15,0.334
+Low Value / High Risk,Affiliate,USA,Mobile,66,240.26,3.48,0.443
+At Risk High Value,Social,USA,Mobile,65,367.35,4.94,0.697
+High Value Loyal,Email,USA,Mobile,62,460.47,5.68,0.29
+Low Value / High Risk,Email,USA,Desktop,62,223.27,3.31,0.499
+At Risk High Value,Paid Search,USA,Mobile,61,353.05,4.8,0.664
+At Risk High Value,Paid Search,USA,Desktop,58,351.18,4.57,0.687
+High Value Loyal,Email,USA,Desktop,58,494.34,6.09,0.336
+Growth Potential,Affiliate,USA,Desktop,55,132.81,2.07,0.354
+Low Value / High Risk,Referral,USA,Desktop,55,228.8,3.44,0.451
+High Value Loyal,Social,USA,Desktop,53,453.87,5.53,0.325
+At Risk High Value,Referral,USA,Mobile,50,383.15,5.1,0.685
+Growth Potential,Paid Search,Canada,Mobile,50,133.21,2.22,0.25
+At Risk High Value,Organic,USA,Desktop,49,374.8,4.84,0.692
+High Value Loyal,Referral,USA,Desktop,48,445.76,5.63,0.333
+Low Value / High Risk,Organic,Canada,Mobile,48,246.0,3.71,0.42
+Low Value / High Risk,Paid Search,Canada,Mobile,47,224.81,3.0,0.467
+Growth Potential,Organic,Canada,Mobile,45,139.17,2.2,0.283
+At Risk High Value,Email,USA,Mobile,43,392.61,5.07,0.69
+At Risk High Value,Social,USA,Desktop,43,343.57,4.53,0.674
+Growth Potential,Social,Canada,Mobile,37,128.44,2.05,0.298
+High Value Loyal,Affiliate,USA,Mobile,36,485.46,6.17,0.315
+Low Value / High Risk,Email,Canada,Mobile,36,207.31,3.31,0.503
+Low Value / High Risk,Affiliate,USA,Desktop,35,217.64,3.29,0.468
+Low Value / High Risk,Organic,Canada,Desktop,35,188.86,2.91,0.528
+Growth Potential,Paid Search,Canada,Desktop,31,144.01,2.26,0.32
+Growth Potential,Organic,USA,Tablet,29,112.99,1.93,0.295
+Low Value / High Risk,Organic,USA,Tablet,28,223.53,3.29,0.55
+Growth Potential,Organic,UK,Mobile,27,118.16,1.96,0.352
+Growth Potential,Social,Canada,Desktop,27,142.27,2.15,0.316
+Growth Potential,Organic,Canada,Desktop,26,126.22,2.12,0.287
+Growth Potential,Paid Search,USA,Tablet,26,152.24,2.38,0.293
+Growth Potential,Social,UK,Mobile,26,151.61,2.31,0.328
+High Value Loyal,Social,Canada,Mobile,26,477.46,5.77,0.322
+At Risk High Value,Affiliate,USA,Mobile,25,370.97,4.84,0.665
+High Value Loyal,Paid Search,Canada,Mobile,25,461.75,5.76,0.334
+Low Value / High Risk,Organic,UK,Mobile,24,217.37,3.25,0.501
+At Risk High Value,Referral,USA,Desktop,23,417.14,5.17,0.639
+Growth Potential,Paid Search,UK,Mobile,23,134.77,1.96,0.274
+Growth Potential,Referral,Canada,Mobile,23,135.04,2.26,0.304
+Growth Potential,Referral,UK,Mobile,23,143.07,2.39,0.345
+High Value Loyal,Affiliate,USA,Desktop,23,478.67,6.0,0.302
+Low Value / High Risk,Paid Search,Canada,Desktop,23,257.65,3.7,0.362
+Growth Potential,Email,Canada,Mobile,22,158.3,2.36,0.328
+High Value Loyal,Organic,Canada,Mobile,22,452.71,5.41,0.343
+Low Value / High Risk,Social,Canada,Mobile,22,239.1,3.27,0.436
+At Risk High Value,Affiliate,USA,Desktop,21,404.29,5.1,0.65
+Growth Potential,Paid Search,UK,Desktop,20,126.1,2.0,0.288
+Low Value / High Risk,Social,Canada,Desktop,20,217.79,2.95,0.464
+At Risk High Value,Email,USA,Desktop,19,397.62,4.95,0.685
+Growth Potential,Email,USA,Tablet,19,115.62,1.68,0.279
+Growth Potential,Social,USA,Tablet,19,144.0,2.26,0.313
+Growth Potential,Email,Canada,Desktop,18,134.6,2.22,0.319
+Low Value / High Risk,Referral,Canada,Mobile,18,241.97,3.0,0.449
+Low Value / High Risk,Social,USA,Tablet,18,226.0,3.39,0.424
+Growth Potential,Unknown,USA,Mobile,17,149.62,2.29,0.359
+High Value Loyal,Organic,Canada,Desktop,17,469.47,5.88,0.287
+Growth Potential,Affiliate,Canada,Mobile,16,134.27,2.31,0.305
+High Value Loyal,Paid Search,Canada,Desktop,16,479.64,5.88,0.271
+Low Value / High Risk,Paid Search,USA,Tablet,16,192.11,2.94,0.458
+Low Value / High Risk,Paid Search,UK,Desktop,15,236.83,3.53,0.428
+Low Value / High Risk,Paid Search,UK,Mobile,15,196.17,2.87,0.534
+At Risk High Value,Organic,Canada,Mobile,14,411.3,5.21,0.691
+At Risk High Value,Organic,UK,Mobile,14,376.54,4.79,0.624
+At Risk High Value,Paid Search,Canada,Mobile,14,362.89,4.43,0.678
+High Value Loyal,Paid Search,USA,Tablet,14,454.24,5.93,0.343
+Low Value / High Risk,Affiliate,Canada,Mobile,14,245.66,3.57,0.441
+Growth Potential,Referral,USA,Tablet,13,124.23,2.08,0.366
+High Value Loyal,Organic,USA,Tablet,13,471.6,6.0,0.291
+Low Value / High Risk,Email,Canada,Desktop,13,195.35,2.92,0.588
+Low Value / High Risk,Organic,UK,Desktop,13,228.61,3.23,0.479
+At Risk High Value,Organic,Canada,Desktop,12,403.64,4.92,0.697
+At Risk High Value,Paid Search,Canada,Desktop,12,332.55,4.25,0.657
+At Risk High Value,Paid Search,UK,Mobile,12,322.05,4.67,0.648
+Growth Potential,Organic,UK,Desktop,12,138.21,2.33,0.329
+Growth Potential,Social,UK,Desktop,12,112.63,1.92,0.387
+Growth Potential,Unknown,USA,Desktop,12,119.31,2.08,0.403
+High Value Loyal,Email,Canada,Mobile,12,429.73,5.42,0.259
+High Value Loyal,Paid Search,UK,Mobile,12,449.24,5.58,0.297
+High Value Loyal,Referral,USA,Tablet,12,448.74,5.42,0.382
+Low Value / High Risk,Referral,UK,Mobile,12,181.08,2.42,0.478
+At Risk High Value,Social,Canada,Mobile,11,400.07,5.64,0.683
+High Value Loyal,Referral,Canada,Mobile,11,488.0,5.91,0.343
+Low Value / High Risk,Affiliate,Canada,Desktop,11,201.63,2.91,0.457
+Low Value / High Risk,Email,UK,Mobile,11,219.14,3.55,0.409
+Low Value / High Risk,Referral,USA,Tablet,11,246.25,3.27,0.444
+Growth Potential,Affiliate,Canada,Desktop,10,160.58,2.3,0.302
+Growth Potential,Affiliate,USA,Tablet,10,115.85,1.9,0.218
+Growth Potential,Referral,Canada,Desktop,10,159.81,2.8,0.397
+High Value Loyal,Organic,UK,Mobile,10,492.85,5.6,0.335
+Low Value / High Risk,Email,USA,Tablet,10,263.63,3.7,0.392
+At Risk High Value,Organic,USA,Tablet,9,406.31,5.44,0.642
+Growth Potential,Affiliate,UK,Desktop,9,133.16,2.11,0.298
+High Value Loyal,Social,Canada,Desktop,9,461.47,6.0,0.314
+Low Value / High Risk,Referral,Canada,Desktop,9,231.57,3.56,0.402
+At Risk High Value,Referral,Canada,Mobile,8,361.76,5.88,0.648
+High Value Loyal,Unknown,USA,Mobile,8,418.99,5.25,0.378
+Low Value / High Risk,Affiliate,UK,Mobile,8,217.54,3.25,0.451
+At Risk High Value,Paid Search,UK,Desktop,7,360.16,4.29,0.618
+At Risk High Value,Social,USA,Tablet,7,317.3,4.14,0.69
+Growth Potential,Email,UK,Mobile,7,149.37,2.0,0.286
+Growth Potential,Referral,UK,Desktop,7,116.72,2.14,0.324
+High Value Loyal,Paid Search,UK,Desktop,7,474.74,6.0,0.301
+Low Value / High Risk,Unknown,USA,Mobile,7,236.38,3.43,0.439
+At Risk High Value,Affiliate,Canada,Mobile,6,385.09,4.5,0.782
+At Risk High Value,Email,Canada,Desktop,6,347.91,3.67,0.714
+At Risk High Value,Email,Canada,Mobile,6,325.18,4.17,0.638
+At Risk High Value,Email,USA,Tablet,6,380.78,5.5,0.647
+At Risk High Value,Unknown,USA,Desktop,6,307.79,3.83,0.669
+Growth Potential,Organic,Canada,Tablet,6,129.71,2.33,0.297
+High Value Loyal,Referral,Canada,Desktop,6,432.97,5.5,0.389
+High Value Loyal,Social,UK,Desktop,6,444.41,6.17,0.303
+High Value Loyal,Social,USA,Tablet,6,447.99,5.83,0.391
+Low Value / High Risk,Email,UK,Desktop,6,235.69,3.0,0.287
+Low Value / High Risk,Social,UK,Desktop,6,174.47,2.33,0.461
+Low Value / High Risk,Social,UK,Mobile,6,213.7,2.67,0.594
+At Risk High Value,Email,UK,Mobile,5,396.04,4.2,0.716
+At Risk High Value,Social,UK,Desktop,5,420.48,5.6,0.637
+Growth Potential,Email,UK,Desktop,5,129.11,2.2,0.373
+Growth Potential,Social,Canada,Tablet,5,105.97,2.2,0.23
+High Value Loyal,Affiliate,Canada,Desktop,5,412.55,5.8,0.344
+High Value Loyal,Affiliate,Canada,Mobile,5,439.37,5.2,0.352
+High Value Loyal,Affiliate,UK,Mobile,5,472.73,6.6,0.248
+High Value Loyal,Email,Canada,Desktop,5,486.85,5.6,0.261
+High Value Loyal,Email,USA,Tablet,5,408.38,5.6,0.394
+High Value Loyal,Referral,UK,Mobile,5,493.98,6.4,0.314
+Low Value / High Risk,Affiliate,USA,Tablet,5,178.13,2.0,0.531
+Low Value / High Risk,Unknown,Canada,Mobile,5,240.43,3.6,0.455
+At Risk High Value,Referral,Canada,Desktop,4,390.26,6.0,0.698
+At Risk High Value,Social,Canada,Desktop,4,339.27,4.5,0.609
+At Risk High Value,Social,UK,Mobile,4,361.57,5.0,0.687
+Growth Potential,Affiliate,UK,Mobile,4,152.83,2.25,0.201
+Growth Potential,Paid Search,Canada,Tablet,4,137.53,2.75,0.318
+Growth Potential,Unknown,Canada,Mobile,4,71.95,1.5,0.338
+High Value Loyal,Affiliate,USA,Tablet,4,501.41,6.0,0.308
+High Value Loyal,Email,UK,Desktop,4,462.56,5.75,0.279
+High Value Loyal,Email,UK,Mobile,4,521.06,6.5,0.26
+High Value Loyal,Organic,UK,Desktop,4,476.06,6.5,0.175
+High Value Loyal,Social,UK,Mobile,4,516.24,6.25,0.267
+Low Value / High Risk,Affiliate,UK,Desktop,4,271.25,3.0,0.27
+Low Value / High Risk,Organic,Canada,Tablet,4,231.05,3.25,0.556
+Low Value / High Risk,Referral,UK,Desktop,4,156.77,2.5,0.671
+Low Value / High Risk,Unknown,USA,Desktop,4,202.48,3.0,0.631
+At Risk High Value,Email,UK,Desktop,3,438.1,5.67,0.665
+At Risk High Value,Organic,UK,Desktop,3,387.98,4.67,0.664
+At Risk High Value,Social,UK,Tablet,3,330.44,4.0,0.625
+At Risk High Value,Unknown,USA,Mobile,3,396.07,5.0,0.695
+Growth Potential,Organic,UK,Tablet,3,170.82,2.0,0.337
+Growth Potential,Unknown,USA,Tablet,3,127.85,1.33,0.474
+High Value Loyal,Organic,UK,Tablet,3,460.57,6.0,0.356
+High Value Loyal,Paid Search,Canada,Tablet,3,438.62,5.33,0.252
+High Value Loyal,Unknown,USA,Desktop,3,397.68,5.0,0.378
+Low Value / High Risk,Paid Search,Canada,Tablet,3,244.23,4.33,0.527
+At Risk High Value,Affiliate,Canada,Desktop,2,570.85,6.0,0.646
+At Risk High Value,Organic,UK,Tablet,2,404.12,4.0,0.596
+At Risk High Value,Paid Search,Canada,Tablet,2,477.41,5.0,0.783
+At Risk High Value,Paid Search,USA,Tablet,2,381.25,4.0,0.678
+At Risk High Value,Referral,USA,Tablet,2,453.11,5.0,0.591
+At Risk High Value,Social,Canada,Tablet,2,482.39,5.5,0.765
+At Risk High Value,Unknown,Canada,Desktop,2,396.88,4.5,0.689
+Growth Potential,Email,Canada,Tablet,2,81.36,1.0,0.434
+Growth Potential,Paid Search,UK,Tablet,2,197.66,3.5,0.221
+Growth Potential,Referral,Canada,Tablet,2,196.8,3.5,0.46
+Growth Potential,Referral,UK,Tablet,2,0.0,0.0,0.21
+Growth Potential,Social,UK,Tablet,2,117.77,2.0,0.351
+Growth Potential,Unknown,UK,Mobile,2,125.82,2.0,0.249
+High Value Loyal,Affiliate,UK,Desktop,2,403.21,5.5,0.409
+High Value Loyal,Organic,Canada,Tablet,2,421.99,6.0,0.319
+High Value Loyal,Paid Search,UK,Tablet,2,416.6,5.0,0.268
+High Value Loyal,Referral,UK,Desktop,2,378.76,5.0,0.452
+High Value Loyal,Social,Canada,Tablet,2,501.79,5.0,0.348
+High Value Loyal,Unknown,Canada,Desktop,2,565.81,5.5,0.431
+High Value Loyal,Unknown,Canada,Mobile,2,600.98,8.0,0.451
+Low Value / High Risk,Email,UK,Tablet,2,270.07,4.5,0.324
+Low Value / High Risk,Organic,UK,Tablet,2,193.26,2.0,0.489
+Low Value / High Risk,Paid Search,UK,Tablet,2,156.88,2.0,0.669
+Low Value / High Risk,Unknown,Canada,Desktop,2,147.09,2.5,0.508
+At Risk High Value,Affiliate,Canada,Tablet,1,349.23,4.0,0.705
+At Risk High Value,Affiliate,UK,Desktop,1,249.04,4.0,0.582
+At Risk High Value,Affiliate,UK,Mobile,1,559.15,5.0,0.738
+At Risk High Value,Affiliate,USA,Tablet,1,326.94,3.0,0.63
+At Risk High Value,Email,Canada,Tablet,1,294.45,4.0,0.64
+At Risk High Value,Organic,Canada,Tablet,1,304.0,4.0,0.635
+At Risk High Value,Referral,UK,Tablet,1,311.98,4.0,0.774
+At Risk High Value,Unknown,Canada,Mobile,1,240.61,2.0,0.949
+Growth Potential,Email,UK,Tablet,1,49.79,1.0,0.222
+High Value Loyal,Email,Canada,Tablet,1,571.3,6.0,0.307
+High Value Loyal,Unknown,UK,Desktop,1,605.09,5.0,0.41
+High Value Loyal,Unknown,USA,Tablet,1,356.74,5.0,0.381
+Low Value / High Risk,Affiliate,Canada,Tablet,1,255.11,5.0,0.438
+Low Value / High Risk,Email,Canada,Tablet,1,260.58,3.0,0.549
+Low Value / High Risk,Referral,Canada,Tablet,1,134.31,3.0,0.781
+Low Value / High Risk,Social,Canada,Tablet,1,177.32,3.0,0.574
+Low Value / High Risk,Unknown,UK,Mobile,1,336.97,5.0,0.369
+Low Value / High Risk,Unknown,USA,Tablet,1,261.55,2.0,0.259

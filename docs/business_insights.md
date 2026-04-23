@@ -1,23 +1,37 @@
-# Business Insights (Initial)
+# Business Insights
 
-## Executive Highlights
-- Revenue growth is positive but uneven across months, suggesting campaign bursts rather than consistent lifecycle monetization.
-- Churn risk is concentrated in specific customer segments with weak engagement signals and higher support friction.
-- Campaign ROI dispersion indicates budget should be rebalanced toward top-performing channels and creative cohorts.
+## Executive Summary
+- The business has **6,000 customers** with **3,282 active subscribers** and an estimated **MRR proxy of $123,158**.
+- Subscription churn is currently **24.03%**, indicating retention pressure despite healthy acquisition and purchasing activity.
+- Campaign economics are strong overall with portfolio **ROI proxy of 4.81x**, but performance is uneven across channels and campaigns.
 
-## Major Findings
-- Cohort retention declines sharply after initial acquisition, then stabilizes at lower levels.
-- High-value customers at elevated churn risk represent the highest immediate revenue-protection opportunity.
-- Customer support burden correlates with churn indicators in higher-risk groups.
-- Device and channel combinations materially affect conversion and downstream order behavior.
+## Key Findings
+- Conversion and Monetization:
+  - Average order value is **$72.41** with a strong **repeat purchase rate of 89.05%**.
+  - Conversion-event share across web/app events is **28.72%**, but funnel progression varies by traffic source and device.
+- Retention and Churn:
+  - Mean month-3 cohort retention is **13.9%**, showing sharp post-acquisition decay in the first quarter.
+  - **21.88%** of customers are in the high-risk churn band; high-risk share is concentrated in specific acquisition/device combinations.
+- Marketing Performance:
+  - Top campaigns (e.g., `Campaign_15`, `Campaign_13`, `Campaign_24`) deliver ROI proxies above **15x**.
+  - Campaign-level CAC proxies vary materially, signaling clear opportunities to rebalance budget toward efficient campaigns.
+- Customer Health and Support:
+  - Support ticket burden is **2.74 tickets per support-contacting customer**.
+  - Average satisfaction is **3.76/5**; reducing high-friction tickets could improve retention in at-risk groups.
 
-## Recommended Actions
-- Launch a focused save campaign for high-value at-risk customers with tailored offers and proactive support outreach.
-- Shift paid media spend toward campaigns with stronger ROI proxy and conversion efficiency; pause bottom quartile campaigns pending creative refresh.
-- Strengthen month 1-3 onboarding journeys and post-purchase nudges to improve early retention.
-- Set a weekly churn-risk watchlist and ownership model across marketing, product, and support.
+## Likely Business Drivers
+- Early lifecycle onboarding and value realization are insufficient, causing rapid early retention decay.
+- Acquisition scale is not always matched by downstream conversion quality and retention durability.
+- Support load and unresolved friction likely amplify churn risk for medium/high-value segments.
 
-## Next Steps
-- Validate top drivers with controlled lifecycle experiments.
-- Create region-level playbooks for low-retention geographies.
-- Add ongoing executive KPI tracking using dashboard extracts.
+## Recommended Actions (Prioritized)
+1. Launch a 60-day retention intervention for high-risk customers with personalized onboarding, lifecycle messaging, and save offers.
+2. Reallocate marketing spend from bottom-quartile ROI campaigns to top performers while testing refreshed creatives on paused campaigns.
+3. Build a churn watchlist workflow for Customer Success and Support focused on high-value/high-risk cohorts.
+4. Add funnel diagnostics by device/channel to improve checkout conversion and reduce drop-off.
+5. Track progress weekly through dashboard KPIs with explicit targets for churn, retention, and campaign efficiency.
+
+## Analyst Next Steps
+- Run controlled uplift experiments for lifecycle interventions by risk band.
+- Add region-level campaign and retention playbooks for underperforming geographies.
+- Instrument support issue taxonomy and root-cause categories to tie operational fixes to churn outcomes.

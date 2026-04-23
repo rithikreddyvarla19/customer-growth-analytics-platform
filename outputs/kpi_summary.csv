@@ -1,0 +1,11 @@
+kpi_name,kpi_value
+total_customers,6000.0
+active_subscribers,3282.0
+subscription_churn_rate,0.2403
+monthly_recurring_revenue_proxy,123158.0
+average_order_value,72.41
+repeat_purchase_rate,0.8905
+campaign_roi_proxy,4.8123
+conversion_event_rate,0.2872
+support_ticket_burden_per_customer,2.7431
+high_risk_customer_share,0.2188
