@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+
 import pandas as pd
 
 
@@ -25,7 +26,9 @@ def main() -> None:
     monthly_kpis.to_csv(dashboard_dir / "dashboard_executive_overview.csv", index=False)
     retention.to_csv(dashboard_dir / "dashboard_retention_churn.csv", index=False)
     campaign.to_csv(dashboard_dir / "dashboard_marketing_conversion.csv", index=False)
-    segmentation.to_csv(dashboard_dir / "dashboard_revenue_segmentation.csv", index=False)
+    segmentation.to_csv(
+        dashboard_dir / "dashboard_revenue_segmentation.csv", index=False
+    )
 
     packaged = {
         "kpi_summary": kpi_summary,
@@ -38,7 +41,9 @@ def main() -> None:
         "support": support,
     }
 
-    with pd.ExcelWriter(outputs_dir / "customer_growth_analytics_outputs.xlsx", engine="openpyxl") as writer:
+    with pd.ExcelWriter(
+        outputs_dir / "customer_growth_analytics_outputs.xlsx", engine="openpyxl"
+    ) as writer:
         for sheet_name, data in packaged.items():
             data.to_excel(writer, sheet_name=sheet_name[:31], index=False)
 

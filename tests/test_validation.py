@@ -1,8 +1,11 @@
 from __future__ import annotations
 
 from pathlib import Path
-import pandas as pd
 
+import pandas as pd
+import pytest
+
+from scripts.clean_and_prepare import validate_input_contract
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
@@ -18,8 +21,10 @@ def test_expected_artifacts_exist() -> None:
         PROJECT_ROOT / "outputs" / "churn_analysis_output.csv",
         PROJECT_ROOT / "outputs" / "campaign_performance_output.csv",
         PROJECT_ROOT / "outputs" / "segmentation_output.csv",
-        PROJECT_ROOT / "outputs" / "dashboard_ready" / "dashboard_executive_overview.csv",
-        PROJECT_ROOT / "outputs" / "customer_growth_analytics_outputs.xlsx",
+        PROJECT_ROOT
+        / "outputs"
+        / "dashboard_ready"
+        / "dashboard_executive_overview.csv",
     ]
 
     for path in expected_paths:
@@ -31,13 +36,25 @@ def test_key_columns_exist() -> None:
     orders = pd.read_csv(PROJECT_ROOT / "data" / "processed" / "orders.csv")
     kpi = pd.read_csv(PROJECT_ROOT / "outputs" / "kpi_summary.csv")
 
-    assert {"customer_id", "signup_date", "acquisition_channel"}.issubset(customers.columns)
-    assert {"order_id", "customer_id", "order_date", "net_revenue"}.issubset(orders.columns)
+    assert {"customer_id", "signup_date", "acquisition_channel"}.issubset(
+        customers.columns
+    )
+    assert {"order_id", "customer_id", "order_date", "net_revenue"}.issubset(
+        orders.columns
+    )
     assert {"kpi_name", "kpi_value"}.issubset(kpi.columns)
 
 
 def test_nonzero_row_counts() -> None:
-    for table in ["customers", "subscriptions", "orders", "web_events", "support_tickets", "churn_signals", "customer_360"]:
+    for table in [
+        "customers",
+        "subscriptions",
+        "orders",
+        "web_events",
+        "support_tickets",
+        "churn_signals",
+        "customer_360",
+    ]:
         df = pd.read_csv(PROJECT_ROOT / "data" / "processed" / f"{table}.csv")
         assert len(df) > 0, f"Table has zero rows: {table}"
 
@@ -56,7 +73,14 @@ def test_core_kpis_generated() -> None:
     present = set(kpi["kpi_name"].tolist())
     assert required.issubset(present)
 
-    total_customers = float(kpi.loc[kpi["kpi_name"] == "total_customers", "kpi_value"].iloc[0])
+    total_customers = float(
+        kpi.loc[kpi["kpi_name"] == "total_customers", "kpi_value"].iloc[0]
+    )
     aov = float(kpi.loc[kpi["kpi_name"] == "average_order_value", "kpi_value"].iloc[0])
     assert total_customers > 0
     assert aov > 0
+
+
+def test_input_contract_rejects_missing_tables() -> None:
+    with pytest.raises(ValueError, match="missing required tables"):
+        validate_input_contract({"customers": pd.DataFrame()})

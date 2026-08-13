@@ -1,7 +1,13 @@
 # Customer Growth Analytics Platform
 
 ## Project Overview
-`customer-growth-analytics-platform` is a standalone, end-to-end Data Analyst project for a subscription + ecommerce hybrid business. It demonstrates how a principal analyst can move from messy source data to executive-ready insights and dashboard-ready outputs.
+This repository builds customer-growth measures for a synthetic subscription and ecommerce business. It cleans source tables, validates relationships, calculates KPIs, and exports dashboard inputs.
+
+## Constraints and trade-offs
+
+- SQLite and Pandas keep local execution simple but are not intended for concurrent or out-of-memory workloads.
+- Generated CSV and workbook outputs are reproducible artifacts, not source-of-truth data.
+- KPI definitions are examples and require agreement with finance and growth stakeholders before operational use.
 
 ## Business Problem
 How can a growth organization improve customer acquisition efficiency, conversion quality, retention, churn prevention, and revenue growth while balancing campaign spend and support burden?

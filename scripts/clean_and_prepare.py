@@ -3,8 +3,8 @@
 from __future__ import annotations
 
 from pathlib import Path
-import pandas as pd
 
+import pandas as pd
 
 DATE_COLUMNS = {
     "customers": ["signup_date"],
@@ -26,6 +26,24 @@ ID_COLUMNS = {
 }
 
 
+def validate_input_contract(tables: dict[str, pd.DataFrame]) -> None:
+    missing_tables = sorted(set(DATE_COLUMNS) - set(tables))
+    if missing_tables:
+        raise ValueError(f"missing required tables: {', '.join(missing_tables)}")
+    errors: list[str] = []
+    for table_name, date_columns in DATE_COLUMNS.items():
+        required = set(date_columns)
+        if table_name in ID_COLUMNS:
+            required.add(ID_COLUMNS[table_name])
+        if table_name != "customers":
+            required.add("customer_id")
+        missing = sorted(required - set(tables[table_name].columns))
+        if missing:
+            errors.append(f"{table_name}: {', '.join(missing)}")
+    if errors:
+        raise ValueError("missing required columns: " + "; ".join(errors))
+
+
 def load_raw_tables(raw_dir: Path) -> dict[str, pd.DataFrame]:
     tables = {}
     for name in DATE_COLUMNS:
@@ -35,9 +53,12 @@ def load_raw_tables(raw_dir: Path) -> dict[str, pd.DataFrame]:
 
 
 def parse_dates(tables: dict[str, pd.DataFrame]) -> None:
+    validate_input_contract(tables)
     for table_name, cols in DATE_COLUMNS.items():
         for col in cols:
-            tables[table_name][col] = pd.to_datetime(tables[table_name][col], errors="coerce")
+            tables[table_name][col] = pd.to_datetime(
+                tables[table_name][col], errors="coerce"
+            )
 
 
 def deduplicate_tables(tables: dict[str, pd.DataFrame]) -> dict[str, int]:
@@ -50,12 +71,20 @@ def deduplicate_tables(tables: dict[str, pd.DataFrame]) -> dict[str, int]:
 
 
 def standardize_missing_values(tables: dict[str, pd.DataFrame]) -> None:
-    tables["customers"]["acquisition_channel"] = tables["customers"]["acquisition_channel"].fillna("Unknown")
-    tables["subscriptions"]["plan_type"] = tables["subscriptions"]["plan_type"].fillna("Basic")
-    tables["campaigns"]["spend"] = tables["campaigns"]["spend"].fillna(tables["campaigns"]["spend"].median())
+    tables["customers"]["acquisition_channel"] = tables["customers"][
+        "acquisition_channel"
+    ].fillna("Unknown")
+    tables["subscriptions"]["plan_type"] = tables["subscriptions"]["plan_type"].fillna(
+        "Basic"
+    )
+    tables["campaigns"]["spend"] = tables["campaigns"]["spend"].fillna(
+        tables["campaigns"]["spend"].median()
+    )
 
     orders = tables["orders"]
-    orders["net_revenue"] = orders["net_revenue"].fillna(orders["order_amount"] - orders["discount_amount"])
+    orders["net_revenue"] = orders["net_revenue"].fillna(
+        orders["order_amount"] - orders["discount_amount"]
+    )
     orders["campaign_id"] = orders["campaign_id"].fillna(-1).astype(int)
 
     web = tables["web_events"]
@@ -63,28 +92,48 @@ def standardize_missing_values(tables: dict[str, pd.DataFrame]) -> None:
     web["campaign_id"] = web["campaign_id"].fillna(-1).astype(int)
 
     support = tables["support_tickets"]
-    support["satisfaction_score"] = support["satisfaction_score"].fillna(support["satisfaction_score"].median())
+    support["satisfaction_score"] = support["satisfaction_score"].fillna(
+        support["satisfaction_score"].median()
+    )
 
 
 def enforce_types(tables: dict[str, pd.DataFrame]) -> None:
     for table_name, id_col in ID_COLUMNS.items():
         tables[table_name][id_col] = tables[table_name][id_col].astype(int)
 
-    for table_name in ["subscriptions", "orders", "web_events", "support_tickets", "churn_signals"]:
-        tables[table_name]["customer_id"] = tables[table_name]["customer_id"].astype(int)
+    for table_name in [
+        "subscriptions",
+        "orders",
+        "web_events",
+        "support_tickets",
+        "churn_signals",
+    ]:
+        tables[table_name]["customer_id"] = tables[table_name]["customer_id"].astype(
+            int
+        )
 
     tables["orders"]["net_revenue"] = tables["orders"]["net_revenue"].round(2)
     tables["orders"]["order_amount"] = tables["orders"]["order_amount"].round(2)
     tables["orders"]["discount_amount"] = tables["orders"]["discount_amount"].round(2)
-    tables["churn_signals"]["risk_score"] = tables["churn_signals"]["risk_score"].round(4)
+    tables["churn_signals"]["risk_score"] = tables["churn_signals"]["risk_score"].round(
+        4
+    )
 
 
 def validate_foreign_keys(tables: dict[str, pd.DataFrame]) -> pd.DataFrame:
     customer_ids = set(tables["customers"]["customer_id"].tolist())
     validation_rows = []
 
-    for table_name in ["subscriptions", "orders", "web_events", "support_tickets", "churn_signals"]:
-        missing_count = int((~tables[table_name]["customer_id"].isin(customer_ids)).sum())
+    for table_name in [
+        "subscriptions",
+        "orders",
+        "web_events",
+        "support_tickets",
+        "churn_signals",
+    ]:
+        missing_count = int(
+            (~tables[table_name]["customer_id"].isin(customer_ids)).sum()
+        )
         validation_rows.append(
             {
                 "check_name": f"fk_{table_name}_customer_id",
@@ -125,7 +174,9 @@ def build_customer_360(tables: dict[str, pd.DataFrame]) -> pd.DataFrame:
 
     sub_summary = (
         subscriptions.sort_values("start_date")
-        .drop_duplicates(subset=["customer_id"], keep="last")[["customer_id", "status", "plan_type", "monthly_fee", "auto_renew"]]
+        .drop_duplicates(subset=["customer_id"], keep="last")[
+            ["customer_id", "status", "plan_type", "monthly_fee", "auto_renew"]
+        ]
         .rename(columns={"status": "subscription_status", "plan_type": "current_plan"})
     )
 
@@ -143,7 +194,11 @@ def build_customer_360(tables: dict[str, pd.DataFrame]) -> pd.DataFrame:
         customers.merge(order_summary, on="customer_id", how="left")
         .merge(sub_summary, on="customer_id", how="left")
         .merge(support_summary, on="customer_id", how="left")
-        .merge(churn[["customer_id", "risk_score", "churn_flag"]], on="customer_id", how="left")
+        .merge(
+            churn[["customer_id", "risk_score", "churn_flag"]],
+            on="customer_id",
+            how="left",
+        )
     )
 
     fill_defaults = {
@@ -163,13 +218,17 @@ def build_customer_360(tables: dict[str, pd.DataFrame]) -> pd.DataFrame:
     customer_360 = customer_360.fillna(fill_defaults)
     customer_360["avg_order_value"] = customer_360["avg_order_value"].round(2)
     customer_360["total_revenue"] = customer_360["total_revenue"].round(2)
-    customer_360["avg_ticket_satisfaction"] = customer_360["avg_ticket_satisfaction"].round(2)
+    customer_360["avg_ticket_satisfaction"] = customer_360[
+        "avg_ticket_satisfaction"
+    ].round(2)
     customer_360["avg_resolution_hours"] = customer_360["avg_resolution_hours"].round(2)
 
     return customer_360
 
 
-def write_processed_tables(tables: dict[str, pd.DataFrame], customer_360: pd.DataFrame, processed_dir: Path) -> None:
+def write_processed_tables(
+    tables: dict[str, pd.DataFrame], customer_360: pd.DataFrame, processed_dir: Path
+) -> None:
     processed_dir.mkdir(parents=True, exist_ok=True)
     for name, table in tables.items():
         table.to_csv(processed_dir / f"{name}.csv", index=False)
@@ -196,7 +255,9 @@ def main() -> None:
         }
         for table_name, removed in duplicates_removed.items()
     ]
-    quality_report = pd.concat([pd.DataFrame(quality_rows), validation_report], ignore_index=True)
+    quality_report = pd.concat(
+        [pd.DataFrame(quality_rows), validation_report], ignore_index=True
+    )
 
     customer_360 = build_customer_360(tables)
 

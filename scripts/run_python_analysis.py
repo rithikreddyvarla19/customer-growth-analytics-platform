@@ -2,14 +2,14 @@
 
 from __future__ import annotations
 
-from pathlib import Path
 import sqlite3
+from pathlib import Path
+
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import matplotlib.pyplot as plt
 import seaborn as sns
 from scipy import stats
-
 
 sns.set_theme(style="whitegrid")
 
@@ -21,7 +21,9 @@ def ensure_dirs(project_root: Path) -> tuple[Path, Path]:
     return outputs_dir, figures_dir
 
 
-def export_cohort_analysis(conn: sqlite3.Connection, outputs_dir: Path, figures_dir: Path) -> pd.DataFrame:
+def export_cohort_analysis(
+    conn: sqlite3.Connection, outputs_dir: Path, figures_dir: Path
+) -> pd.DataFrame:
     cohort_query = """
     WITH first_signup AS (
         SELECT customer_id, strftime('%Y-%m-01', signup_date) AS cohort_month
@@ -65,7 +67,12 @@ def export_cohort_analysis(conn: sqlite3.Connection, outputs_dir: Path, figures_
     cohort_df = pd.read_sql_query(cohort_query, conn)
     cohort_df.to_csv(outputs_dir / "cohort_analysis_output.csv", index=False)
 
-    cohort_pivot = cohort_df.pivot_table(index="cohort_month", columns="month_number", values="retention_rate", aggfunc="mean")
+    cohort_pivot = cohort_df.pivot_table(
+        index="cohort_month",
+        columns="month_number",
+        values="retention_rate",
+        aggfunc="mean",
+    )
     plt.figure(figsize=(12, 5))
     sns.heatmap(cohort_pivot, cmap="Blues", linewidths=0.2)
     plt.title("Customer Cohort Retention Heatmap")
@@ -76,7 +83,9 @@ def export_cohort_analysis(conn: sqlite3.Connection, outputs_dir: Path, figures_
     return cohort_df
 
 
-def export_churn_analysis(conn: sqlite3.Connection, outputs_dir: Path, figures_dir: Path) -> pd.DataFrame:
+def export_churn_analysis(
+    conn: sqlite3.Connection, outputs_dir: Path, figures_dir: Path
+) -> pd.DataFrame:
     churn_df = pd.read_sql_query(
         """
         SELECT
@@ -103,12 +112,27 @@ def export_churn_analysis(conn: sqlite3.Connection, outputs_dir: Path, figures_d
         conn,
     )
 
-    churn_df["risk_band"] = pd.cut(churn_df["risk_score"], bins=[-0.01, 0.35, 0.58, 1.0], labels=["Low", "Medium", "High"])
+    churn_df["risk_band"] = pd.cut(
+        churn_df["risk_score"],
+        bins=[-0.01, 0.35, 0.58, 1.0],
+        labels=["Low", "Medium", "High"],
+    )
     churn_df.to_csv(outputs_dir / "churn_analysis_output.csv", index=False)
 
     plt.figure(figsize=(8, 5))
-    band_summary = churn_df.groupby("risk_band", observed=False)["customer_id"].count().reset_index(name="customers")
-    sns.barplot(data=band_summary, x="risk_band", y="customers", hue="risk_band", palette="flare", legend=False)
+    band_summary = (
+        churn_df.groupby("risk_band", observed=False)["customer_id"]
+        .count()
+        .reset_index(name="customers")
+    )
+    sns.barplot(
+        data=band_summary,
+        x="risk_band",
+        y="customers",
+        hue="risk_band",
+        palette="flare",
+        legend=False,
+    )
     plt.title("Customer Risk Band Distribution")
     plt.tight_layout()
     plt.savefig(figures_dir / "churn_risk_distribution.png", dpi=150)
@@ -117,7 +141,9 @@ def export_churn_analysis(conn: sqlite3.Connection, outputs_dir: Path, figures_d
     return churn_df
 
 
-def export_campaign_analysis(conn: sqlite3.Connection, outputs_dir: Path, figures_dir: Path) -> pd.DataFrame:
+def export_campaign_analysis(
+    conn: sqlite3.Connection, outputs_dir: Path, figures_dir: Path
+) -> pd.DataFrame:
     campaign_df = pd.read_sql_query(
         """
         SELECT
@@ -143,17 +169,28 @@ def export_campaign_analysis(conn: sqlite3.Connection, outputs_dir: Path, figure
 
     campaign_df["roi_proxy"] = np.where(
         campaign_df["spend"] > 0,
-        (campaign_df["attributed_revenue"] - campaign_df["spend"]) / campaign_df["spend"],
+        (campaign_df["attributed_revenue"] - campaign_df["spend"])
+        / campaign_df["spend"],
         0,
     )
-    campaign_df["conversion_rate"] = np.where(campaign_df["clicks"] > 0, campaign_df["conversions"] / campaign_df["clicks"], 0)
-    campaign_df["cac_proxy"] = np.where(campaign_df["conversions"] > 0, campaign_df["spend"] / campaign_df["conversions"], np.nan)
+    campaign_df["conversion_rate"] = np.where(
+        campaign_df["clicks"] > 0, campaign_df["conversions"] / campaign_df["clicks"], 0
+    )
+    campaign_df["cac_proxy"] = np.where(
+        campaign_df["conversions"] > 0,
+        campaign_df["spend"] / campaign_df["conversions"],
+        np.nan,
+    )
     campaign_df.to_csv(outputs_dir / "campaign_performance_output.csv", index=False)
 
     median_spend = campaign_df["spend"].median()
-    high_spend = campaign_df.loc[campaign_df["spend"] >= median_spend, "conversion_rate"]
+    high_spend = campaign_df.loc[
+        campaign_df["spend"] >= median_spend, "conversion_rate"
+    ]
     low_spend = campaign_df.loc[campaign_df["spend"] < median_spend, "conversion_rate"]
-    t_stat, p_value = stats.ttest_ind(high_spend, low_spend, equal_var=False, nan_policy="omit")
+    t_stat, p_value = stats.ttest_ind(
+        high_spend, low_spend, equal_var=False, nan_policy="omit"
+    )
 
     test_result = pd.DataFrame(
         [
@@ -170,7 +207,9 @@ def export_campaign_analysis(conn: sqlite3.Connection, outputs_dir: Path, figure
 
     plt.figure(figsize=(10, 5))
     plot_df = campaign_df.sort_values("roi_proxy", ascending=False).head(12)
-    sns.barplot(data=plot_df, y="campaign_name", x="roi_proxy", hue="channel", dodge=False)
+    sns.barplot(
+        data=plot_df, y="campaign_name", x="roi_proxy", hue="channel", dodge=False
+    )
     plt.title("Top Campaigns by ROI Proxy")
     plt.xlabel("ROI Proxy")
     plt.ylabel("Campaign")
@@ -184,19 +223,26 @@ def export_campaign_analysis(conn: sqlite3.Connection, outputs_dir: Path, figure
 
 def export_segmentation(outputs_dir: Path, churn_df: pd.DataFrame) -> pd.DataFrame:
     segmentation = churn_df.copy()
-    segmentation["value_tier"] = pd.qcut(segmentation["total_revenue"], q=4, labels=["Low", "Mid", "Upper-Mid", "High"])
+    segmentation["value_tier"] = pd.qcut(
+        segmentation["total_revenue"], q=4, labels=["Low", "Mid", "Upper-Mid", "High"]
+    )
     segmentation["segment"] = np.select(
         [
-            (segmentation["value_tier"] == "High") & (segmentation["risk_score"] < 0.58),
-            (segmentation["value_tier"].isin(["High", "Upper-Mid"])) & (segmentation["risk_score"] >= 0.58),
-            (segmentation["value_tier"].isin(["Mid", "Upper-Mid"])) & (segmentation["risk_score"] < 0.58),
+            (segmentation["value_tier"] == "High")
+            & (segmentation["risk_score"] < 0.58),
+            (segmentation["value_tier"].isin(["High", "Upper-Mid"]))
+            & (segmentation["risk_score"] >= 0.58),
+            (segmentation["value_tier"].isin(["Mid", "Upper-Mid"]))
+            & (segmentation["risk_score"] < 0.58),
         ],
         ["High Value Loyal", "At Risk High Value", "Growth Potential"],
         default="Low Value / High Risk",
     )
 
     segment_output = (
-        segmentation.groupby(["segment", "acquisition_channel", "device_preference"], observed=False)
+        segmentation.groupby(
+            ["segment", "acquisition_channel", "device_preference"], observed=False
+        )
         .agg(
             customers=("customer_id", "count"),
             avg_revenue=("total_revenue", "mean"),
@@ -214,7 +260,9 @@ def export_segmentation(outputs_dir: Path, churn_df: pd.DataFrame) -> pd.DataFra
     return segment_output
 
 
-def export_trends(conn: sqlite3.Connection, outputs_dir: Path, figures_dir: Path) -> pd.DataFrame:
+def export_trends(
+    conn: sqlite3.Connection, outputs_dir: Path, figures_dir: Path
+) -> pd.DataFrame:
     trend_df = pd.read_sql_query(
         """
         SELECT
@@ -264,7 +312,14 @@ def main() -> None:
                 },
                 {
                     "metric": "mean_retention_month_3",
-                    "value": round(float(cohort_df.loc[cohort_df["month_number"] == 3, "retention_rate"].mean()), 4),
+                    "value": round(
+                        float(
+                            cohort_df.loc[
+                                cohort_df["month_number"] == 3, "retention_rate"
+                            ].mean()
+                        ),
+                        4,
+                    ),
                 },
                 {
                     "metric": "high_risk_customers",
