@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import sqlite3
 from pathlib import Path
-import pandas as pd
 
+import pandas as pd
 
 QUERY_FILES = {
     "monthly_kpis": "01_monthly_kpis.sql",
@@ -40,16 +40,97 @@ def main() -> None:
 
         kpi_summary = pd.DataFrame(
             [
-                {"kpi_name": "total_customers", "kpi_value": int(scalar_query(conn, "SELECT COUNT(*) FROM customers"))},
-                {"kpi_name": "active_subscribers", "kpi_value": int(scalar_query(conn, "SELECT COUNT(*) FROM subscriptions WHERE status = 'Active'"))},
-                {"kpi_name": "subscription_churn_rate", "kpi_value": round(scalar_query(conn, "SELECT AVG(CASE WHEN status='Cancelled' THEN 1.0 ELSE 0 END) FROM subscriptions"), 4)},
-                {"kpi_name": "monthly_recurring_revenue_proxy", "kpi_value": round(scalar_query(conn, "SELECT SUM(monthly_fee) FROM subscriptions WHERE status='Active'"), 2)},
-                {"kpi_name": "average_order_value", "kpi_value": round(scalar_query(conn, "SELECT AVG(net_revenue) FROM orders"), 2)},
-                {"kpi_name": "repeat_purchase_rate", "kpi_value": round(scalar_query(conn, "SELECT AVG(CASE WHEN order_count > 1 THEN 1.0 ELSE 0 END) FROM (SELECT customer_id, COUNT(*) AS order_count FROM orders GROUP BY customer_id)"), 4)},
-                {"kpi_name": "campaign_roi_proxy", "kpi_value": round(scalar_query(conn, "SELECT (SUM(attributed_revenue)-SUM(spend))/SUM(spend) FROM campaigns"), 4)},
-                {"kpi_name": "conversion_event_rate", "kpi_value": round(scalar_query(conn, "SELECT AVG(is_conversion_event * 1.0) FROM web_events"), 4)},
-                {"kpi_name": "support_ticket_burden_per_customer", "kpi_value": round(scalar_query(conn, "SELECT COUNT(*) * 1.0 / COUNT(DISTINCT customer_id) FROM support_tickets"), 4)},
-                {"kpi_name": "high_risk_customer_share", "kpi_value": round(scalar_query(conn, "SELECT AVG(CASE WHEN risk_score >= 0.58 THEN 1.0 ELSE 0 END) FROM churn_signals"), 4)},
+                {
+                    "kpi_name": "total_customers",
+                    "kpi_value": int(
+                        scalar_query(conn, "SELECT COUNT(*) FROM customers")
+                    ),
+                },
+                {
+                    "kpi_name": "active_subscribers",
+                    "kpi_value": int(
+                        scalar_query(
+                            conn,
+                            "SELECT COUNT(*) FROM subscriptions WHERE status = 'Active'",
+                        )
+                    ),
+                },
+                {
+                    "kpi_name": "subscription_churn_rate",
+                    "kpi_value": round(
+                        scalar_query(
+                            conn,
+                            "SELECT AVG(CASE WHEN status='Cancelled' THEN 1.0 ELSE 0 END) FROM subscriptions",
+                        ),
+                        4,
+                    ),
+                },
+                {
+                    "kpi_name": "monthly_recurring_revenue_proxy",
+                    "kpi_value": round(
+                        scalar_query(
+                            conn,
+                            "SELECT SUM(monthly_fee) FROM subscriptions WHERE status='Active'",
+                        ),
+                        2,
+                    ),
+                },
+                {
+                    "kpi_name": "average_order_value",
+                    "kpi_value": round(
+                        scalar_query(conn, "SELECT AVG(net_revenue) FROM orders"), 2
+                    ),
+                },
+                {
+                    "kpi_name": "repeat_purchase_rate",
+                    "kpi_value": round(
+                        scalar_query(
+                            conn,
+                            "SELECT AVG(CASE WHEN order_count > 1 THEN 1.0 ELSE 0 END) FROM (SELECT customer_id, COUNT(*) AS order_count FROM orders GROUP BY customer_id)",
+                        ),
+                        4,
+                    ),
+                },
+                {
+                    "kpi_name": "campaign_roi_proxy",
+                    "kpi_value": round(
+                        scalar_query(
+                            conn,
+                            "SELECT (SUM(attributed_revenue)-SUM(spend))/SUM(spend) FROM campaigns",
+                        ),
+                        4,
+                    ),
+                },
+                {
+                    "kpi_name": "conversion_event_rate",
+                    "kpi_value": round(
+                        scalar_query(
+                            conn,
+                            "SELECT AVG(is_conversion_event * 1.0) FROM web_events",
+                        ),
+                        4,
+                    ),
+                },
+                {
+                    "kpi_name": "support_ticket_burden_per_customer",
+                    "kpi_value": round(
+                        scalar_query(
+                            conn,
+                            "SELECT COUNT(*) * 1.0 / COUNT(DISTINCT customer_id) FROM support_tickets",
+                        ),
+                        4,
+                    ),
+                },
+                {
+                    "kpi_name": "high_risk_customer_share",
+                    "kpi_value": round(
+                        scalar_query(
+                            conn,
+                            "SELECT AVG(CASE WHEN risk_score >= 0.58 THEN 1.0 ELSE 0 END) FROM churn_signals",
+                        ),
+                        4,
+                    ),
+                },
             ]
         )
         kpi_summary.to_csv(outputs_dir / "kpi_summary.csv", index=False)
